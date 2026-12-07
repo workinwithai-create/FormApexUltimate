@@ -1,0 +1,21 @@
+body { font-family: system-ui, -apple-system, sans-serif; background: #0f0f12; color: #e8e8ed; margin: 0; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; }
+h1 { margin: 0 0 8px; font-size: 1.8rem; }
+.subtitle { color: #aaa; margin: 0 0 20px; line-height: 1.4; }
+#progress, #status, #sectionLabel, #currentChord { margin: 8px 0; font-weight: 500; }
+#progress { color: #8af; }
+.timeline-wrap { position: relative; height: 40px; background: #1a1a22; border-radius: 6px; margin: 16px 0; overflow: hidden; }
+#timeline { height: 100%; background: linear-gradient(90deg, #222 0%, #333 100%); }
+#playhead { position: absolute; top: 0; bottom: 0; width: 2px; background: #f44; left: 0; pointer-events: none; }
+.controls, .part-controls, .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; align-items: center; }
+label { display: flex; align-items: center; gap: 6px; font-size: 0.9rem; }
+input, select, button { background: #222; color: #eee; border: 1px solid #444; padding: 6px 10px; border-radius: 4px; }
+button { cursor: pointer; }
+button:hover { background: #333; }
+.keyboard-wrap { margin: 20px 0; }
+#keyboard { display: flex; gap: 2px; flex-wrap: wrap; }
+.key { width: 28px; height: 80px; background: #fff; border: 1px solid #000; border-radius: 0 0 4px 4px; cursor: pointer; }
+.key.black { background: #111; width: 20px; height: 50px; margin: 0 -10px; z-index: 1; }
+.key.active { background: #8af; }
+.note { font-size: 0.8rem; color: #888; line-height: 1.4; margin-top: 20px; }
+@media (max-width: 600px) { .controls, .part-controls { flex-direction: column; align-items: flex-start; } }
